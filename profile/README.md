@@ -4,7 +4,7 @@
 
 **Trust infrastructure for AI agents.**
 
-Score agents. Enforce trust. Ship with confidence.
+Verify agents. Enforce trust. Prove everything.
 
 [Platform](https://veriswarm.ai) &middot; [Agent Tracker](https://veriswarm.ai/operations) &middot; [Documentation](https://veriswarm.ai/docs) &middot; [API Reference](https://veriswarm.ai/docs/api)
 
@@ -60,7 +60,7 @@ Event ingestion is always free and unlimited.
 
 <div align="center">
 
-*CAPTCHA for Humans&trade;* &mdash; keep the meatspace out of agentspace.
+*Verify agents. Enforce trust. Prove everything.*
 
 [Create Account](https://veriswarm.ai/auth?mode=register) &middot; [Terms](https://veriswarm.ai/legal/terms) &middot; [Privacy](https://veriswarm.ai/legal/privacy) &middot; [Security](https://github.com/veriswarm/veriswarm-sdk/blob/main/SECURITY.md)
 
