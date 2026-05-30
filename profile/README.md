@@ -86,6 +86,13 @@ Event ingestion is always free and unlimited.
 - **Trust Center:** [veriswarm.ai/trust](https://veriswarm.ai/trust)
 - **Status:** [veriswarm.ai/status](https://veriswarm.ai/status)
 
+### Open curriculum
+
+[ai-infra-curriculum](https://github.com/ai-infra-curriculum) — open-source
+AI infrastructure curriculum maintained by VeriSwarm. 12 paired learning /
+solutions tracks covering security, MLOps, platform, performance,
+architecture, and SRE roles.
+
 ---
 
 <div align="center">
